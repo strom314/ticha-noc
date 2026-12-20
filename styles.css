@@ -10,13 +10,14 @@
 nav {
   display: flex;
   justify-content: space-between;
-  gap: 20px;
+  gap: clamp(10px, 2vw, 20px);
 }
 
 a {
   text-decoration: none;
   color: var(--mist);
-  font-size: 1.2rem;
+  font-size: clamp(0.85rem, 0.6vw + 0.65rem, 1.2rem);
+  white-space: nowrap;
 }
 
 * {
@@ -29,40 +30,38 @@ body {
   color: var(--bone);
 }
 
-body,
-body * {
-  /* border: 1px solid black; */
-}
 
 header {
   margin-left: 5%;
   margin-right: 5%;
-  margin-top: 30px;
-  margin-bottom: 30px;
+  margin-top: clamp(16px, 3vw, 30px);
+  margin-bottom: clamp(16px, 3vw, 30px);
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 header img {
-  width: 100px;
+  width: clamp(44px, 8vw, 100px);
 }
 
 .logo-title {
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  gap: 20px;
+  gap: clamp(8px, 2vw, 20px);
 
   font-family: "Cinzel decorative", "Courier";
   font-weight: 500;
-  font-size: 3rem;
+  font-size: clamp(1.1rem, 3.5vw, 3rem);
 
   color: var(--oak);
 }
 
 .logo-title img {
-  border-radius: 50px;
+  border-radius: 50%;
   /* border: #43434d 2px solid; */
   border: none;
 }
@@ -89,10 +88,11 @@ header img {
   top: 80%;
   left: 50%;
   transform: translate(-50%, -50%);
+  width: 84%;
   max-width: 90%;
-  padding: 16px;
+  padding: clamp(12px, 2vw, 16px);
   text-align: center;
-  font-size: 1.2rem;
+  font-size: clamp(0.9rem, 0.6vw + 0.65rem, 1.2rem);
 
   color: var(--bone);
 
@@ -121,7 +121,7 @@ header img {
 
 .band-section h2 {
   text-align: center;
-  font-size: 2rem;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
   margin: none;
   color: #a98258;
   font-family: "Cinzel decorative", "Courier";
@@ -160,12 +160,13 @@ header img {
 .card-info h3 {
   margin: 0;
   color: var(--bone);
-  font-size: 1.3rem;
+  font-size: clamp(1rem, 1vw + 0.6rem, 1.3rem);
 }
 
 .card-info p {
   margin: 4px 0 0;
   color: var(--oak);
+  font-size: clamp(0.85rem, 0.5vw + 0.6rem, 1rem);
 }
 
 footer {
@@ -173,14 +174,51 @@ footer {
   justify-content: space-between;
   padding: 2% 5% 2% 5%;
   align-items: center;
+  gap: clamp(10px, 2vw, 20px);
+  font-size: clamp(0.75rem, 0.5vw + 0.55rem, 1rem);
 
   font-family: "Cinzel decorative";
   background-color: var(--slate);
 }
 
 footer img {
-  width: 100px;
-  border-radius: 50px;
+  width: clamp(44px, 8vw, 100px);
+  border-radius: 50%;
 
   border: var(--slate) 3px solid;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    margin-bottom: 48px;
+  }
+
+  .hero img {
+    height: auto;
+  }
+
+  .hero-text {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 16px;
+  }
+
+  .video-section,
+  .band-section {
+    padding: 24px 5%;
+  }
+
+  .band-grid {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 24px 5%;
+  }
 }
