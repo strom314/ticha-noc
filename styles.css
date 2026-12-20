@@ -245,6 +245,15 @@ footer img {
   width: 100%;
   height: auto;
   display: block;
+
+  box-shadow: 20px 20px 0px 0px var(--slate);
+}
+
+.description-text h2 {
+  font-size: 3rem;
+  font-family: "Faculty Glyphic";
+  font-weight: 200;
+  color: var(--tray-red);
 }
 
 @media (max-width: 768px) {
@@ -253,7 +262,6 @@ footer img {
     flex-direction: column;
     gap: 24px;
     padding: 40px 5%;
+    margin-right: 10px;
   }
 }
-
-
