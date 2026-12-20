@@ -1,0 +1,136 @@
+:root {
+  --ink: #1c1b21; /* Page background, headings */
+  --slate: #43434d; /* Cards, footers, borders */
+  --tray-red: #c0182f; /* Buttons and accents */
+  --oak: #a98258; /* Secondary accent, tags */
+  --bone: #efeae0; /* Light background, text on dark */
+  --mist: #b7c6d5; /* Links, small highlights */
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--mist);
+  font-size: 1.2rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--ink);
+  color: var(--bone);
+}
+
+body,
+body * {
+  /* border: 1px solid black; */
+}
+
+header {
+  margin-left: 5%;
+  margin-right: 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+header img {
+  width: 100px;
+}
+
+.logo-title {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+
+  font-family: "Almendra SC", "Courier";
+  font-weight: 500;
+  font-size: 3rem;
+
+  color: var(--oak);
+}
+
+.logo-title img {
+  border-radius: 50px;
+  /* border: #43434d 2px solid; */
+  border: none;
+}
+
+.hero {
+  padding-right: 5%;
+  padding-left: 5%;
+  position: relative;
+  width: 100%;
+  height: 80vh;
+
+  margin-bottom: 150px;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 80%;
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.video-section {
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.video-section iframe {
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+}
+
+.band-section {
+  padding: 24px;
+}
+
+.band-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin: none;
+  color: #a98258;
+}
+
+.band-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.band-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
