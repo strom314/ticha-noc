@@ -24,6 +24,7 @@ a {
 }
 
 body {
+  margin: 0px;
   background-color: var(--ink);
   color: var(--bone);
 }
@@ -36,11 +37,11 @@ body * {
 header {
   margin-left: 5%;
   margin-right: 5%;
+  margin-top: 30px;
+  margin-bottom: 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-
-  margin-bottom: 20px;
 }
 
 header img {
@@ -121,6 +122,9 @@ header img {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+
+  /* margin-left: 5%;
+  margin-right: 5%; */
 }
 
 .band-card {
@@ -147,6 +151,7 @@ header img {
 .card-info h3 {
   margin: 0;
   color: var(--bone);
+  font-size: 1.3rem;
 }
 
 .card-info p {
@@ -156,6 +161,17 @@ header img {
 
 footer {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
+  padding: 2% 5% 2% 5%;
   align-items: center;
+
+  font-family: "Cinzel decorative";
+  background-color: var(--slate);
+}
+
+footer img {
+  width: 100px;
+  border-radius: 50px;
+
+  border: var(--slate) 3px solid;
 }
