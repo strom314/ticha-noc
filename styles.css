@@ -30,7 +30,6 @@ body {
   color: var(--bone);
 }
 
-
 header {
   margin-left: 5%;
   margin-right: 5%;
@@ -222,3 +221,39 @@ footer img {
     padding: 24px 5%;
   }
 }
+
+/* memmbers */
+
+.description-card {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 60px 5%;
+}
+
+.description-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.description-image,
+.description-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.description-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .description-card,
+  .description-card:nth-child(even) {
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px 5%;
+  }
+}
+
+
